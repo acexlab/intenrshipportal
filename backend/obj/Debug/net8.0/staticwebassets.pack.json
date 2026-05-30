@@ -1,0 +1,65 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\jonadh.ef\\OneDrive - NeST Group\\Documents\\codes\\Internship\\backend\\wwwroot\\uploads\\internship-materials\\2\\2de6fa03-a6cb-4dea-b3cd-f99f2f27714a.pdf",
+      "PackagePath": "staticwebassets\\uploads\\internship-materials\\2\\2de6fa03-a6cb-4dea-b3cd-f99f2f27714a.pdf"
+    },
+    {
+      "Id": "C:\\Users\\jonadh.ef\\OneDrive - NeST Group\\Documents\\codes\\Internship\\backend\\wwwroot\\uploads\\internship-materials\\2\\6d5f1f99-9baa-494e-8911-9e9b12a3705d.pdf",
+      "PackagePath": "staticwebassets\\uploads\\internship-materials\\2\\6d5f1f99-9baa-494e-8911-9e9b12a3705d.pdf"
+    },
+    {
+      "Id": "C:\\Users\\jonadh.ef\\OneDrive - NeST Group\\Documents\\codes\\Internship\\backend\\wwwroot\\uploads\\internship-materials\\2\\73fa093f-1c81-4c32-9de5-dbd2362b372c.pdf",
+      "PackagePath": "staticwebassets\\uploads\\internship-materials\\2\\73fa093f-1c81-4c32-9de5-dbd2362b372c.pdf"
+    },
+    {
+      "Id": "C:\\Users\\jonadh.ef\\OneDrive - NeST Group\\Documents\\codes\\Internship\\backend\\wwwroot\\uploads\\internship-materials\\2\\cd817b68-d926-4829-bd15-4bf6c4680ea7.pdf",
+      "PackagePath": "staticwebassets\\uploads\\internship-materials\\2\\cd817b68-d926-4829-bd15-4bf6c4680ea7.pdf"
+    },
+    {
+      "Id": "C:\\Users\\jonadh.ef\\OneDrive - NeST Group\\Documents\\codes\\Internship\\backend\\wwwroot\\uploads\\internship-materials\\2\\d7068875-4390-4d4f-8563-9ef4460055af.pdf",
+      "PackagePath": "staticwebassets\\uploads\\internship-materials\\2\\d7068875-4390-4d4f-8563-9ef4460055af.pdf"
+    },
+    {
+      "Id": "C:\\Users\\jonadh.ef\\OneDrive - NeST Group\\Documents\\codes\\Internship\\backend\\wwwroot\\uploads\\internship-materials\\2\\dcfbf1e8-b20f-4cd5-b913-9232c06ac0da.pdf",
+      "PackagePath": "staticwebassets\\uploads\\internship-materials\\2\\dcfbf1e8-b20f-4cd5-b913-9232c06ac0da.pdf"
+    },
+    {
+      "Id": "C:\\Users\\jonadh.ef\\OneDrive - NeST Group\\Documents\\codes\\Internship\\backend\\wwwroot\\uploads\\internship-materials\\2\\f9051750-c980-4208-b8bc-47363f645601.pdf",
+      "PackagePath": "staticwebassets\\uploads\\internship-materials\\2\\f9051750-c980-4208-b8bc-47363f645601.pdf"
+    },
+    {
+      "Id": "C:\\Users\\jonadh.ef\\OneDrive - NeST Group\\Documents\\codes\\Internship\\backend\\wwwroot\\uploads\\internship-materials\\5\\ca1edd0e-bf91-49cd-bb7f-da60745267a8.pdf",
+      "PackagePath": "staticwebassets\\uploads\\internship-materials\\5\\ca1edd0e-bf91-49cd-bb7f-da60745267a8.pdf"
+    },
+    {
+      "Id": "C:\\Users\\jonadh.ef\\OneDrive - NeST Group\\Documents\\codes\\Internship\\backend\\wwwroot\\uploads\\internship-materials\\7\\5c9fc623-35a2-4f3f-a7a2-4504926f100a.pdf",
+      "PackagePath": "staticwebassets\\uploads\\internship-materials\\7\\5c9fc623-35a2-4f3f-a7a2-4504926f100a.pdf"
+    },
+    {
+      "Id": "C:\\Users\\jonadh.ef\\OneDrive - NeST Group\\Documents\\codes\\Internship\\backend\\wwwroot\\uploads\\internship-materials\\8\\a124f04d-14b6-408b-89b0-9dce26522c42.pdf",
+      "PackagePath": "staticwebassets\\uploads\\internship-materials\\8\\a124f04d-14b6-408b-89b0-9dce26522c42.pdf"
+    },
+    {
+      "Id": "C:\\Users\\jonadh.ef\\OneDrive - NeST Group\\Documents\\codes\\Internship\\backend\\wwwroot\\uploads\\internship-posters\\8\\1c66d6ca-250c-4917-878f-5c92475d2b46.jpg",
+      "PackagePath": "staticwebassets\\uploads\\internship-posters\\8\\1c66d6ca-250c-4917-878f-5c92475d2b46.jpg"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.backend.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.backend.props",
+      "PackagePath": "build\\backend.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.backend.props",
+      "PackagePath": "buildMultiTargeting\\backend.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.backend.props",
+      "PackagePath": "buildTransitive\\backend.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
