@@ -139,3 +139,4 @@ C:\Users\jonadh.ef\OneDrive - NeST Group\Documents\codes\Internship\.codex-build
 C:\Users\jonadh.ef\OneDrive - NeST Group\Documents\codes\Internship\.codex-build\backend-certificate-check\backend.runtimeconfig.json
 C:\Users\jonadh.ef\OneDrive - NeST Group\Documents\codes\Internship\.codex-build\backend-certificate-check\backend.dll
 C:\Users\jonadh.ef\OneDrive - NeST Group\Documents\codes\Internship\.codex-build\backend-certificate-check\backend.pdb
+C:\Users\jonadh.ef\OneDrive - NeST Group\Documents\codes\Internship\backend\obj\Debug\net8.0\backend.sourcelink.json

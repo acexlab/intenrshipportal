@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "G+VZf1ccoOl2cjszzMsdkWgxFaV/WeGq7zYzaXmeCWo=",
+  "Hash": "mvSINwF1KY+CZbM46K0xi2OVJOWsBeY2K7N8xyy9m5w=",
   "Source": "backend",
   "BasePath": "_content/backend",
   "Mode": "Default",
@@ -224,6 +224,25 @@
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\uploads\\internship-posters\\8\\1c66d6ca-250c-4917-878f-5c92475d2b46.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\jonadh.ef\\OneDrive - NeST Group\\Documents\\codes\\Internship\\backend\\wwwroot\\uploads\\internship-posters\\9\\c67ae75b-ca07-4d65-96ec-2615146adb7f.jpg",
+      "SourceId": "backend",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\jonadh.ef\\OneDrive - NeST Group\\Documents\\codes\\Internship\\backend\\wwwroot\\",
+      "BasePath": "_content/backend",
+      "RelativePath": "uploads/internship-posters/9/c67ae75b-ca07-4d65-96ec-2615146adb7f.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\internship-posters\\9\\c67ae75b-ca07-4d65-96ec-2615146adb7f.jpg"
     }
   ]
 }

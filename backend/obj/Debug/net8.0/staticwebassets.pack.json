@@ -45,6 +45,10 @@
       "PackagePath": "staticwebassets\\uploads\\internship-posters\\8\\1c66d6ca-250c-4917-878f-5c92475d2b46.jpg"
     },
     {
+      "Id": "C:\\Users\\jonadh.ef\\OneDrive - NeST Group\\Documents\\codes\\Internship\\backend\\wwwroot\\uploads\\internship-posters\\9\\c67ae75b-ca07-4d65-96ec-2615146adb7f.jpg",
+      "PackagePath": "staticwebassets\\uploads\\internship-posters\\9\\c67ae75b-ca07-4d65-96ec-2615146adb7f.jpg"
+    },
+    {
       "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.backend.Microsoft.AspNetCore.StaticWebAssets.props",
       "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
     },
